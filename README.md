@@ -33,6 +33,8 @@ This is a microrepository to excecise pull request in github (2026ver)
   * Hi, I am Viony
   * Hi, I'm Han. I love playing tennis!
   * Hello, I am creating a Pull Request !
+  * Hello! Enjoying Software Systems Development at NAIST — happy contributing!
+  * Bonjour! I'm Theo.
   * Hello! I'm Alex!
 * bottom:
 Add nothing below after
