@@ -38,6 +38,7 @@ This is a microrepository to excecise pull request in github (2026ver)
   * Hello! I'm Alex!
   * Thy strength befits a crown.
   * Hello from Nara! I'm Busra, happy to contribute to SSD2026!
+  * *In life, unlike chess, the game continues after checkmate
 * bottom:
 Add nothing below after
 ####
